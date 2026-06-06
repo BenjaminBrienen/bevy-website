@@ -40,7 +40,7 @@ Check out the updated [`atmosphere` example] to see it in action!
 
 ![atmosphere shading](atmosphere_shading.jpg)
 
-[`atmosphere` example]: https://github.com/bevyengine/bevy/blob/latest/examples/3d/atmosphere.rs
+[`atmosphere` example]: https://github.com/bevyengine/bevy/blob/release-0.18.1/examples/3d/atmosphere.rs
 
 ## Generalized Atmospheric Scattering Media
 
